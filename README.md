@@ -1,9 +1,8 @@
-# Demand-Side Energy Management: Tariff-, Carbon- and Peak-Aware Load Control (Design Stage)
-
+# Demand-Side Energy Management: Tariff-, Carbon- and Peak-Aware Load Control
 **BMS-style energy management for a home: shifting flexible loads (EV charging, appliances, workshop equipment) to cheap or low-carbon periods, limiting peak import demand, and responding to supplier demand-flexibility events, using live tariff, smart-meter and grid carbon-intensity data with comfort and safety constraints that always win.**
 
 [![YouTube](https://img.shields.io/badge/YouTube-The%20Control%20Cabinet-red?logo=youtube)](https://www.youtube.com/channel/UC5Cupmz7vlfcodpCX7k8iuQ)
-[![Portfolio](https://img.shields.io/badge/Portfolio-the--control--cabinet-24292f?logo=github)](https://github.com/the-control-cabinet/the-control-cabinet)
+[![Portfolio](https://img.shields.io/badge/Portfolio-the--control--cabinet-24292f?logo=github)](https://github.com/the-control-cabinet)
 ![Domain](https://img.shields.io/badge/BMS-demand%20response-blue)
 ![Status](https://img.shields.io/badge/Status-Design%20stage-yellow)
 
